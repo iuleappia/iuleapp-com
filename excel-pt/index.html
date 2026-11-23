@@ -4,17 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../assets/js/analytics.js"></script>
-
-  <!-- Meta Pixel — Kit Excel (pixel próprio) -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1011225067234199');
-fbq('track', 'PageView');
-</script>
+<script src="../assets/js/meta-pixel.js"></script>
 
 <title>Kit Excel na Prática | Ebook + 10 Planilhas Prontas - IuleApp Excel</title>
 <meta name="description" content="Kit Excel na Prática: ebook de 66 páginas + 10 planilhas prontas (financeiro, fluxo de caixa, estoque, vendas, dashboard, horas, estudos, Gantt e rescisão) + Excel com Inteligência Artificial. Garantia de 7 dias. R$37,90.">
@@ -83,11 +73,23 @@ fbq('track', 'PageView');
     .hero-media img { max-width: 520px; width: 112%; }
     .ia-box { padding: 40px; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 80px; }
   }
+  .custom-sec { background: var(--ink-2); border-bottom: 1px solid var(--ink-line); padding: 28px 0; }
+  .custom-box { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+  .custom-box .kicker { color: #f5b800; }
+  .custom-box h2 { font-size: 1.35rem; line-height: 1.25; color: #fff; margin: 4px 0 6px; }
+  .custom-box p { color: #b9d4c6; margin: 0; }
+  #btn-sob-medida { white-space: nowrap; flex-shrink: 0; }
+  .custom-steps { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: .9rem; color: #cfeedd; }
+  .custom-steps span::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+  @media (min-width: 900px) {
+    .custom-box { flex-direction: row; align-items: center; justify-content: space-between; gap: 40px; }
+    .custom-box h2 { font-size: 1.6rem; }
+  }
 </style>
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt=""
-src="https://www.facebook.com/tr?id=1011225067234199&ev=PageView&noscript=1"></noscript>
+src="https://www.facebook.com/tr?id=710238658220954&ev=PageView&noscript=1"></noscript>
 
 <!-- Ícones (traço fino, estilo Lucide) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -118,6 +120,7 @@ src="https://www.facebook.com/tr?id=1011225067234199&ev=PageView&noscript=1"></n
       <a href="#planilhas">Planilhas</a>
       <a href="#conteudo">Conteúdo</a>
       <a href="#faq">Dúvidas</a>
+      <a href="#sob-medida">Sob medida</a>
     </nav>
     <a href="https://pay.hotmart.com/E108119459L" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Comprar · R$37,90</a>
   </div>
@@ -149,6 +152,22 @@ src="https://www.facebook.com/tr?id=1011225067234199&ev=PageView&noscript=1"></n
     <div class="hero-media">
       <img src="../assets/img/mockup-excel.png" width="900" height="900" alt="Kit Excel na Prática: ebook e planilhas" fetchpriority="high">
     </div>
+  </div>
+</section>
+
+<!-- ========== PLANILHA SOB MEDIDA ========== -->
+<section class="custom-sec" id="sob-medida">
+  <div class="wrap custom-box">
+    <div>
+      <p class="kicker">Planilha sob medida</p>
+      <h2>Não achou a planilha que você precisa?</h2>
+      <p>Descreva como você gostaria que ela fosse e eu crio para você. Você recebe um orçamento antes, sem compromisso.</p>
+      <div class="custom-steps"><span>Você descreve por e-mail</span><span>Recebe o orçamento</span><span>Recebe a planilha pronta</span></div>
+    </div>
+    <a href="mailto:iuletorres@outlook.com?subject=Planilha%20sob%20medida&body=Ol%C3%A1%2C%20Iule%21%20Quero%20uma%20planilha%20sob%20medida.%0A%0A1.%20Para%20que%20vou%20usar%20%28casa%2C%20neg%C3%B3cio%2C%20trabalho%2C%20estudos%29%3A%0A%0A2.%20O%20que%20a%20planilha%20precisa%20fazer%3A%0A%0A3.%20Quais%20informa%C3%A7%C3%B5es%20vou%20preencher%3A%0A%0A4.%20O%20que%20ela%20deve%20calcular%20ou%20mostrar%3A%0A%0A5.%20Vers%C3%A3o%20do%20Excel%20que%20uso%20%28se%20souber%29%3A%0A%0ANome%3A%0AWhatsApp%20%28opcional%29%3A%0A" class="btn btn-primary btn-lg" id="btn-sob-medida">
+      Descrever minha planilha
+      <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
   </div>
 </section>
 
@@ -410,6 +429,13 @@ src="https://www.facebook.com/tr?id=1011225067234199&ev=PageView&noscript=1"></n
       if (window.fbq) fbq('track', 'InitiateCheckout', { value: 37.90, currency: 'BRL', content_name: 'Kit Excel na Prática (PT-BR)' });
       if (window.gtag) gtag('event', 'begin_checkout', { value: 37.90, currency: 'BRL', items: [{ item_name: 'Kit Excel na Prática (PT-BR)' }] });
     });
+  });
+
+  /* --- Pedido de planilha sob medida (Meta Pixel + GA4) --- */
+  const btnSob = document.getElementById('btn-sob-medida');
+  if (btnSob) btnSob.addEventListener('click', () => {
+    if (window.fbq) fbq('track', 'Contact', { content_name: 'Planilha sob medida' });
+    if (window.gtag) gtag('event', 'generate_lead', { item_name: 'Planilha sob medida' });
   });
 
   /* --- Sticky mobile CTA + header border --- */
