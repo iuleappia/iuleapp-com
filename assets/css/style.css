@@ -549,7 +549,7 @@ p { margin: 0; }
    Home — abertura IuleApp + equipe
    ============================================ */
 .brand-hero {
-  --art-h: clamp(380px, 112vw, 600px);
+  --art-h: clamp(230px, 66vw, 520px);
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -564,7 +564,7 @@ p { margin: 0; }
 }
 .brand-inner { padding: calc(var(--art-h) - 48px) var(--gutter) 56px; }
 .brand-hero h1 { margin-bottom: 20px; max-width: 12em; }
-.brand-hero .lead { margin-bottom: 32px; }
+.brand-hero .lead { margin-bottom: 28px; color: #c3cad6; }
 
 .kicker {
   font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
