@@ -1,0 +1,111 @@
+/* ============================================
+   Página ES (/es/) — complementos.
+   Separado do style.css para não afetar as outras páginas.
+   ============================================ */
+
+/* ---------- hero: preço + botão na primeira tela ---------- */
+.hero-es { padding: 20px 0 40px; }
+.hero-es .hero-grid {
+  grid-template-columns: 104px 1fr;
+  grid-template-areas: "title title" "media price" "cta cta" "lead lead" "trust trust";
+  gap: 0 18px;
+  align-items: center;
+}
+.hero-es .hero-copy { display: contents; }
+.hero-es .hero-title { grid-area: title; }
+.hero-es .hero-media { grid-area: media; order: 0; margin: 0; }
+.hero-es .hero-price { grid-area: price; }
+.hero-es .hero-actions { grid-area: cta; margin: 18px 0 24px; justify-content: center; gap: 14px 24px; }
+.hero-es .lead { grid-area: lead; margin-bottom: 24px; }
+.hero-es .trust { grid-area: trust; }
+
+.nw { white-space: nowrap; }
+.hero-es .eyebrow { margin-bottom: 12px; font-size: 0.78rem; }
+.hero-es h1 { font-size: clamp(1.9rem, 8.6vw, 3rem); margin-bottom: 18px; }
+.hero-es .hero-media img { width: 104px; max-width: none; height: 124px; object-fit: cover; }
+.hero-es .hero-actions .btn { width: 100%; padding: 17px 16px; white-space: nowrap; }
+
+.hero-price .amount {
+  font-family: var(--font-head); font-weight: 700; font-size: 2.7rem;
+  line-height: 1; letter-spacing: -0.03em; white-space: nowrap;
+}
+.hero-price .amount span { font-size: 1.15rem; font-weight: 600; vertical-align: 0.85em; margin-right: 5px; }
+.hero-price .note { margin-top: 8px; font-size: 0.92rem; line-height: 1.4; color: var(--on-dark-muted); }
+
+/* ---------- credibilidade ---------- */
+.cred { background: var(--surface); border-bottom: 1px solid var(--line); padding: 32px 0; }
+.cred-grid { display: grid; gap: 24px; }
+.cred h2 { font-size: 1.25rem; letter-spacing: -0.01em; margin-bottom: 10px; line-height: 1.25; }
+.cred-app ul { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 600; }
+.cred-app .star { color: var(--accent); margin-right: 4px; }
+.cred-note { font-size: 0.88rem; color: var(--muted); }
+.cred-buyers { border-top: 1px solid var(--line); padding-top: 24px; font-family: var(--font-head); font-weight: 600; font-size: 1.25rem; line-height: 1.3; }
+
+/* ---------- contenido: primero lo de todos los días ---------- */
+.first { list-style: none; margin: 0 0 56px; padding: 0; display: grid; gap: 14px; }
+.first li { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: var(--paper); }
+.first h3 { font-size: 1.3rem; margin-bottom: 6px; }
+.first p { color: var(--muted); font-size: 0.97rem; }
+.first .cap { display: block; margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: var(--accent); }
+.then { margin-bottom: 22px; }
+.then h3 { font-size: 1.4rem; margin-bottom: 8px; }
+.then p { color: var(--muted); max-width: 38em; }
+
+/* ---------- páginas reales ---------- */
+.pages { display: grid; gap: 32px; }
+.pages figure { margin: 0; }
+.page-shot {
+  display: block; width: 100%; padding: 0; cursor: zoom-in; overflow: hidden;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  font: inherit; color: inherit;
+}
+.page-shot:hover { border-color: var(--accent); }
+.page-shot:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.page-shot img { width: 100%; }
+.page-shot span {
+  display: block; padding: 12px; text-align: center; font-weight: 600; font-size: 0.95rem;
+  color: var(--accent); border-top: 1px solid var(--line);
+}
+.pages figcaption { margin-top: 12px; color: var(--muted); font-size: 0.95rem; }
+.pages figcaption strong { color: var(--text); font-weight: 600; }
+
+.viewer {
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: #fff;
+}
+.viewer::backdrop { background: var(--ink); }
+.viewer-scroll { width: 100%; height: 100%; overflow: auto; -webkit-overflow-scrolling: touch; }
+.viewer img { width: 860px; max-width: none; margin: 60px auto 24px; }
+.viewer-close {
+  position: fixed; top: 12px; right: 12px; z-index: 2; border: 0; border-radius: var(--radius);
+  background: var(--ink); color: #fff; font: 600 0.95rem var(--font-body); padding: 13px 18px; cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .first { grid-template-columns: 1fr 1fr; }
+  .pages { grid-template-columns: 1fr 1fr; gap: 36px 24px; }
+}
+
+@media (min-width: 900px) {
+  .hero-es { padding: 56px 0 72px; }
+  .hero-es .hero-grid { grid-template-columns: 1.15fr 0.85fr; grid-template-areas: "copy media"; gap: 56px; }
+  .hero-es .hero-copy { display: block; grid-area: copy; }
+  .hero-es .eyebrow { margin-bottom: 18px; }
+  .hero-es h1 { font-size: clamp(2.6rem, 4.4vw, 3.6rem); margin-bottom: 18px; }
+  .hero-es .lead { margin-bottom: 26px; }
+  .hero-es .hero-price { display: flex; align-items: center; gap: 20px; }
+  .hero-price .amount { font-size: 3.2rem; }
+  .hero-price .note { margin: 0; }
+  .hero-es .hero-actions { justify-content: flex-start; margin: 22px 0 28px; }
+  .hero-es .hero-actions .btn { width: auto; padding: 17px 28px; }
+  .hero-es .hero-media img { width: 100%; max-width: 440px; height: auto; }
+
+  .cred { padding: 40px 0; }
+  .cred-grid { grid-template-columns: 1.5fr 1fr; gap: 56px; align-items: center; }
+  .cred-buyers { border-top: 0; border-left: 1px solid var(--line); padding: 8px 0 8px 56px; font-size: 1.45rem; }
+
+  .first { grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 72px; }
+  .first li { padding: 28px; }
+  .pages { grid-template-columns: repeat(4, 1fr); }
+  .viewer img { width: min(1100px, 92vw); }
+}
