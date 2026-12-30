@@ -430,6 +430,22 @@ src="https://www.facebook.com/tr?id=710238658220954&ev=PageView&noscript=1"></no
 
 <!-- ========== SCRIPTS ========== -->
 <script>
+  /* --- Origen de la venta: pasa ?src= del anuncio al checkout de Hotmart --- */
+  (() => {
+    let src = new URLSearchParams(location.search).get('src') || '';
+    src = /^[\w-]{1,60}$/.test(src) ? src : '';
+    try {
+      if (src) sessionStorage.setItem('src-es', src);
+      else src = sessionStorage.getItem('src-es') || '';
+    } catch (e) {}
+    if (!src) return;
+    document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(a => {
+      const u = new URL(a.href);
+      u.searchParams.set('src', src);
+      a.href = u.href;
+    });
+  })();
+
   /* --- Checkout tracking (Meta Pixel + GA4) --- */
   document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(a => {
     a.addEventListener('click', () => {
