@@ -109,3 +109,16 @@
   .pages { grid-template-columns: repeat(4, 1fr); }
   .viewer img { width: min(1100px, 92vw); }
 }
+
+/* ---------- guía práctica ---------- */
+.guide { background: var(--surface); border-bottom: 1px solid var(--line); }
+.guide-grid { display: grid; gap: 40px; align-items: center; }
+.guide .eyebrow { color: var(--accent); margin-bottom: 14px; }
+.guide h2 { margin-bottom: 14px; }
+.guide .lead { margin-bottom: 24px; }
+.guide-plan { margin: 22px 0 28px; }
+.guide-media { position: relative; max-width: 440px; margin: 0 auto; width: 100%; aspect-ratio: 1 / 1.12; }
+.guide-media img { position: absolute; width: 70%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 14px 34px rgba(13,17,23,0.13); }
+.guide-media img:first-child { right: 0; top: 0; }
+.guide-media img:last-child { left: 0; bottom: 0; }
+@media (min-width: 900px) { .guide-grid { grid-template-columns: 1.1fr 0.9fr; gap: 64px; } }
